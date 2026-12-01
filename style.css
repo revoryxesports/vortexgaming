@@ -1,0 +1,404 @@
+:root {
+  --background-color: #17191D;
+  --text-color: #F1F1F1;
+  --border-color: #22252B;
+}
+
+
+body {
+  background-color: var(--background-color);
+  font-family: Arial, sans-serif;
+  color: var(--text-color);
+  padding-bottom: 2050px;
+  box-sizing: border-box;
+  margin: 150px auto;
+}
+
+h1 {
+  position: fixed;
+  width: 100%;
+  text-align: center;
+  border-bottom: 2px solid grey;
+  font-size: 40px;
+  font-family: sans-serif;
+  padding: 20px 50px;
+  background-color: #22252B;
+  color: var(--text-color);
+  z-index: 998;
+  margin: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.modul p {
+  text-align: center;
+}
+
+.button-container {
+  background-color: var(--border-color);
+  margin: 10px auto;
+  display: grid;
+  grid-template-columns: 65px minmax(0, 380px);
+  align-items: center;
+  gap: 15px;
+  width: min(100%, 460px);
+}
+
+.button-container p {
+  margin: 0;
+  text-align: right;
+  font-size: clamp(16px, 2vw, 24px);
+}
+
+.button-container a {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 85px;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid grey;
+  border-radius: 14px;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-color);
+  transition: 0.2s;
+}
+
+.button-container a:hover {
+  background-color: lightgrey;
+  transform: scale(1.05);
+}
+
+.button-container a:active {
+  background-color: grey;
+}
+
+#button1_1 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button1_2 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button1_3 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button2_1 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button2_2 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button2_3 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button2_4 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button2_5 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button3_1 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button3_2 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button3_3 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button3_4 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#button3_5 {
+  border: 1px solid grey;
+  border-radius: 14px;
+  padding: 18px;
+  width: 380px;
+  height: 50px;
+  text-align: center;
+  background-color: var(--border-color);
+  box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.95);
+}
+
+#Leitfaden_Start {
+  font-size: 35px;
+  display: grid;
+  text-align: center;
+  margin: 20px auto;
+  justiy-content: center;
+}
+
+a {
+  font-size: 20px;
+  color: var(--text-color);
+}
+
+#Thema {
+  text-align: center;
+  font-size: 28px;
+  font-family: sans-serif;
+  color: var(--text-color);
+  display: grid;
+}
+
+#trading_vs_investieren {
+  position: absolute;
+  top: 535px;
+  left: 1000px;
+  font-size: 24px;
+  color: var(--text-color);
+}
+
+#was_sind_assets {
+  position: absolute;
+  top: 625px;
+  left: 1000px;
+  font-size: 24px; 
+  color: var(--text-color);
+}
+
+#Long_und_Short {
+  position: absolute;
+  top: 725px;
+  left: 1000px;
+  font-size: 24px;
+  color: var(--text-color);
+}
+
+#wie_funktioniert_handelsplatz {
+  position: absolute;
+  top: 920px;
+  left: 1000px;
+  font-size: 24px;
+}
+
+#Angebot_Nachfrage {
+  position: absolute;
+  top: 1025px;
+  left: 1000px;
+  font-size: 24px;
+}
+
+#Bid_Ask_und_Spread {
+  position: absolute;
+  top: 1115px;
+  left: 1000px;
+  font-size: 24px;
+}
+
+#Pips_Punkte_Ticks {
+  position: absolute;
+  top: 1220px;
+  left: 1000px;
+  font-size: 24px;
+}
+
+#wichtigsten_Ordertypen {
+  position: absolute;
+  top: 1320px;
+  left: 1000px;
+  font-size: 24px;
+}
+
+#asien_session {
+  position: absolute;
+  top: 1520px;
+  left: 1000px;
+  font-size: 24px;
+}
+
+#europa_london_session {
+  position: absolute;
+  top: 1620px;
+  left: 1000px;
+  font-size: 24px;
+}
+
+#us_newyork_session {
+  position: absolute;
+  top: 1720px;
+  left: 1000px;
+  font-size: 24px;
+}
+
+#überlappung {
+  position: absolute;
+  top: 1820px;
+  left: 1000px;
+  font-size: 24px;
+}
+
+#wirtschaftsnachrichten {
+  position: absolute;
+  top: 1920px;
+  left: 1000px;
+  font-size: 24px;
+}
+
+
+#Modul2_Inh {
+  position: absolute;
+  top: 820px;
+  left: 850px;
+  font-size: 30px;
+}
+
+#Modul3_Inh {
+  position: absolute;
+  top: 1420px;
+  left: 850px;
+  font-size: 30px;
+}
+
+#Footer_Bereich {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background-color: grey;
+  border-top: 1px solid grey;
+  z-index: 999;
+}
+
+#Footer_Bereich hr {
+  display: none;
+}
+
+#Footer_Bereich p {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 20px;
+  color: black;
+}
+
+#Footer_Bereich p::after {
+  content: "⚠️";
+}
+
+#Footer_Bereich p::before {
+  content: "⚠️";
+}
+
+.Einleitung {
+  text-align: justify;
+  font-family: sans-serif;
+  margin: 10px 600px;
+  color: var(--text-color);
+  display: grid;
+  justify-content: center;
+}
+
+#Modul_1 {
+  width: min(95%, 1000px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+#Absatz1_Einführung, #Absatz2_Einführung {
+  margin: 10px 200px;
+}
