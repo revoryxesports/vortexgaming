@@ -384,7 +384,7 @@ a {
 .Einleitung {
   text-align: justify;
   font-family: sans-serif;
-  margin: 10px 600px;
+  margin: 10px 10%;
   color: var(--text-color);
   display: grid;
   justify-content: center;
@@ -400,5 +400,5 @@ a {
 }
 
 #Absatz1_Einführung, #Absatz2_Einführung {
-  margin: 10px 200px;
+  margin: 10px 10%;
 }
