@@ -402,3 +402,28 @@ a {
 #Absatz1_Einführung, #Absatz2_Einführung {
   margin: 10px 10%;
 }
+
+@media screen and (max-width: 768px) {
+
+  .modul {
+    width: 95%;
+    gap: 15px;
+  }
+
+  .button-container {
+    grid-template-columns: 55px minmax(0, 1fr);
+    gap: 10px;
+    width: 100%;
+  }
+
+  .button-container p {
+    font-size: 16px;
+  }
+
+  .button-container a {
+    min-height: 65px;
+    padding: 10px;
+    font-size: 16px;
+  }
+
+}
