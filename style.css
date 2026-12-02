@@ -32,6 +32,7 @@ h1 {
 
 .modul p {
   text-align: center;
+  font-size: 25px;
 }
 
 .button-container {
@@ -399,7 +400,7 @@ a {
 }
 
 #Absatz1_Einführung, #Absatz2_Einführung {
-  margin: 10px 10%;
+  margin: 10px 300px;
 }
 
 @media screen and (max-width: 768px) {
