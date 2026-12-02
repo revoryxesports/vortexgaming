@@ -4,7 +4,6 @@
   --border-color: #22252B;
 }
 
-
 body {
   background-color: var(--background-color);
   font-family: Arial, sans-serif;
@@ -439,6 +438,39 @@ a {
     font-size: clamp(22px, 6vw, 32px);
     line-height: 1.3;
     text-align: center;
+  }
+
+  .Einleitung {
+    position: static;
+
+    width: 90%;
+    margin: 25px auto;
+
+    display: block;
+    text-align: justify;
+  }
+
+  #Thema {
+    font-size: clamp(19px, 5vw, 25px);
+    text-align: center;
+    line-height: 1.4;
+
+    margin: 0 0 25px 0;
+  }
+
+  #Absatz1_Einführung,
+  #Absatz2_Einführung {
+
+    width: 100%;
+    box-sizing: border-box;
+
+    margin: 15px 0;
+    padding: 0;
+
+    font-size: 15px;
+    line-height: 1.6;
+
+    text-align: justify;
   }
 
 }
