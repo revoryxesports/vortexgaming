@@ -249,4 +249,25 @@ a {
     text-align: justify;
   }
 
+  details {
+        width: 100%;
+        box-sizing: border-box;
+
+        text-align: left;
+        font-size: 18px;
+
+        margin: 15px 0;
+   }
+
+  summary {
+        user-select: none;
+        cursor: pointer;
+
+        margin-left: 0;
+        padding: 5px 0;
+
+        text-align: left;
+        line-height: 1.5;
+   }
+
 }
