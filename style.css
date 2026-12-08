@@ -9,7 +9,7 @@ body {
   background-color: var(--background-color);
   font-family: Arial, sans-serif;
   color: var(--text-color);
-  padding-bottom: 200px;
+  padding-bottom: 100px;
   box-sizing: border-box;
   margin: 150px auto;
 }
@@ -29,9 +29,152 @@ h1 {
   top: 0;
 }
 
+h2 {
+  margin: 15px 500px 10px 500px;
+  color: var(--header-color);
+}
+
+.start-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 240px;
+  height: 60px;
+  background-color: var(--border-color);
+  color: var(--text-color);
+  text-decoration: none;
+  border: 1px solid grey;
+  cursor: pointer;
+  margin-left: 800px;
+  border-radius: 12px;
+  box-shadow: 2px 4px 6px black;
+  transition: 0.2s;
+  margin-top: 2px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+table {
+  text-align: center;
+  margin: 30px auto;
+}
+
+th, td {
+  padding: 18px;
+  max-width: 200px;
+  border: 1px solid grey;
+}
+
+th {
+  font-size: 28px;
+}
+
+tr:first-child th {
+    border-top: none;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+th:first-child,
+td:first-child {
+    border-left: none;
+}
+
+th:last-child,
+td:last-child {
+    border-right: none;
+}
+
+.start-btn:hover {
+  background-color: black;
+  transform: scale(1.05);
+}
+
+.Über-Modul {
+  text-align: center;
+  font-size: 35px;
+  margin-bottom: 50px;
+}
+
+.text-modul {
+  margin-bottom: 200px;
+}
+
+#button_strategien {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 30px auto;
+}
+
+.teil2 {
+  margin-bottom: 200px;
+}
+
+.strategien_button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 190px;
+    height: 50px;
+    background-color: var(--border-color);
+    color: var(--text-color);
+    text-decoration: none;
+    border: 1px solid grey;
+    border-radius: 10px;
+    box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.5);
+    transition: 0.2s;
+}
+
+#strategien_text {
+  text-align: justify;
+  font-family: sans-serif;
+  margin: 10px 600px;
+  color: var(--text-color);
+  display: grid;
+  justify-content: center;
+}
+
+.strategien_button:hover {
+  background-color: black;
+  transform: scale(1.05);
+}
+
+.start-btn a:hover {
+  text-decoration: underline;
+}
+
+#text1_1, #text1_2, #text1_3, #text2_1, #text2_2, #text2_3, #text2_4, #text2_5, #text3_1, #text3_2, #text3_3, #text3_4, #text3_5, #text4_1, #text4_2, #text4_3, #text4_4, #text5_1, #text5_2, #text5_3, #text5_4, #text5_5 {
+  margin-left: 800px;
+  color: var(--header-color);
+}
+
+#grundlagen_absatz1, #grundlagen_absatz2, #grundlagen_absatz3, #strategien_text1, #strategien_text2 {
+  margin-left: 800px;
+  margin-top: 25px;
+  text-align: justify;
+  font-family: sans-serif;
+  margin: 10px 10%;
+  color: var(--text-color);
+  display: grid;
+  justify-content: center;
+}
+  
 .modul p {
   text-align: center;
   font-size: 25px;
+}
+
+ul {
+  margin-left: 500px;
+  margin-right: 500px;
+}
+
+li {
+  margin-bottom: 12px;
 }
 
 .button-container {
@@ -173,7 +316,7 @@ a {
   gap: 12px;
 }
 
-#Absatz1_Einführung, #Absatz2_Einführung {
+#Absatz1_Einführung, #Absatz2_Einführung, #Absatz3_Einführung, #Absatz4_Einführung, #Absatz5_Einführung {
   margin: 10px 500px;
 }
 
@@ -235,7 +378,7 @@ a {
   }
 
   #Absatz1_Einführung,
-  #Absatz2_Einführung {
+  #Absatz2_Einführung, {
 
     width: 100%;
     box-sizing: border-box;
@@ -248,6 +391,10 @@ a {
 
     text-align: justify;
   }
+
+.Absatz3 {
+  color: red !important;
+}
 
   details {
         width: 100%;
