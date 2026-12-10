@@ -6,131 +6,316 @@
 <body>
   <header>
     <h1 id="Überschrift_trading_grundlagen">Die Trading-Grundlagen</h1>
-    <nav>
+    <nav class="button-strategien">
       <a href="index.html" class="start-btn">Zurück zum Start</a>
     </nav>
   </header>
   <main>
     <h2 class="Über-Modul"><u>Modul 1 - Das Fundament // Was ist Trading überhaupt?</u></h2>
 
-   <div id="text1.1" class="text-modul">
+   <div class="text-modul">
     <h2 id="text1_1">1.1 - Trading vs. Investieren</h2>
-    <p id="grundlagen_absatz1"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>Wenn Menschen zum ersten Mal mit dem Thema Börse und Finanzmärkten in Berührung kommen, werfen sie Begriffe wie „Investieren“, „Börse“, „Spekulieren“ und „Trading“ oft in einen Topf. Dabei beschreiben sie unterschiedliche Ansätze mit eigenen Zeitfenstern, Zielen und Anforderungen. Wer einsteigen möchte, sollte diesen Unterschied von Anfang an klar vor Augen haben – denn er bestimmt, wie man Märkte betrachtet, wie viel Zeit man investiert und wie man mit Schwankungen umgeht.</strong></p>
+    <h3>1. Was bedeutet Investieren?</h3>
+    <p class="texte"><strong>Investieren ist der langfristige Vermögensaufbau. Wenn du investierst, kaufst du Finanzwerte – zum Beispiel Aktien von Unternehmen, breit gestreute ETFs oder Anleihen – mit der Absicht, sie über mehrere Jahre oder sogar Jahrzehnte zu behalten.</strong></p>
+   <ul class="liste"><strong>
+     <li>Das Grundprinzip: Du beteiligst dich an der wirtschaftlichen Entwicklung und Wertschöpfung. Unternehmen entwickeln Produkte, erwirtschaften Gewinne, wachsen oder schütten Dividenden aus. Weltwirtschaft und Märkte bewegen sich über lange Zeiträume typischerweise nach oben, auch wenn es zwischendurch immer wieder Rückschläge und Krisen gibt.</li>
+     <li>Zeithorizont: Langfristig (oft 5, 10, 20 oder mehr Jahre). Tägliche Kursschwankungen spielen für den langfristigen Plan meist eine untergeordnete Rolle.</li>
+     <li>Rolle von Schwankungen: Kurseinbrüche („Bärenmärkte“ oder Korrekturen) werden beim Investieren oft ausgesessen oder sogar genutzt, um zu günstigeren Kursen nachzukaufen.</li>
+     <li>Typische Ziele: Altersvorsorge, Vermögensaufbau, Inflationsschutz über lange Zeiträume.</li>
+   </strong></ul>
+     <h3>2. Was bedeutet Trading?</h3>
+    <p class="texte"><strong>Investieren ist der langfristige Vermögensaufbau. Wenn du investierst, kaufst du Finanzwerte – zum Beispiel Aktien von Unternehmen, breit gestreute ETFs oder Anleihen – mit der Absicht, sie über mehrere  Jahre oder sogar Jahrzehnte zu behalten.</strong></p>
+    <ul class="liste"><strong>
+      <li>Das Grundprinzip: Kurse stehen selten still – sie steigen, fallen, pendeln in Spannen oder brechen aus. Trading versucht, aus diesen Bewegungen eine Kursdifferenz herauszuarbeiten. Dabei spielt es grundsätzlich keine Rolle, ob der Markt steigt oder fällt, solange eine Bewegung nachvollziehbar verläuft und ein klares Regelwerk vorliegt.</li>
+      <li>Zeithorizont: Kurz- bis mittelfristig – von Sekunden und Minuten (Scalping) über Stunden (Daytrading) bis hin zu einigen Tagen oder Wochen (Swing Trading).</li>
+      <li>Rolle von Schwankungen: Ohne Bewegung gibt es im Trading kaum Chancen. Ruhige, völlig bewegungslose Märkte sind für viele Trader unattraktiv, während zu wilde, unberechenbare Ausschläge wiederum das Risiko erhöhen.</li>
+      <li>Typische Ziele: Eigenständige Handelsstrategien umsetzen, Marktsituationen regelbasiert nutzen, aktives Risiko- und Positionsmanagement betreiben.</li>
+     </ul>
+    <h3>3. Die wichtigsten Unterschiede auf einen Blick</h3>
+    
+    <table class="tabelle">
+     <thead>
+      <tr>
+        <th>Kriterium</th>
+        <th>Investieren</th>
+        <th>Trading</th>
+      </tr>
+     </thead>
+     <tbody>
+        <tr>
+         <td>Hauptziel</td>
+         <td>Langfristiger Vermögensaufbau & Wertzuwachs</td>
+         <td>Nutzen von Kursbewegungen und Schwankungen</td>
+        </tr>
+        <tr>
+         <td>Typische Haltedauer</td>
+         <td>Jahre bis Jahrzehnte</td>
+         <td>Sekunden/Minuten bis Tage/Wochen</td>
+        </tr>
+        <tr>
+         <td>Zeitaufwand im Alltag</td>
+         <td>Gering (regelmäßige Sparpläne oder gelegentliche Überprüfung)</td>
+         <td>Deutlich höher (Analyse, Planung, Ausführung, Nachbereitung)</td>
+        </tr>
+        <tr>
+         <td>Blick auf den Chart</td>
+         <td>Übergeordnete Trends, Fundamentaldaten, langfristige Entwicklung</td>
+         <td>Konkrete Einstiegs-/Ausstiegspunkte, Chartmuster, Volatilität, Risiko</td>
+        </tr>
+        <tr>
+         <td>Richtung des Gewinns</td>
+         <td>Vor allem steigende Kurse / Erträge</td>
+         <td>Sowohl steigende (Long) als auch fallende (Short) Kurse</td>
+        </tr>
+        <tr>
+         <td>Fehlerkosten bei Fehlentscheidungen</td>
+         <td>Oft durch Zeit und Diversifikation abfederbar</td>
+         <td>Schnelle Verluste möglich, wenn Stop-Loss oder Risikoregeln fehlen</td>
+        </tr>
+     </tbody>
+    </table>
+    <h3>4. Ein entscheidender Punkt: „Long“ und „Short“</h3>
+    <p class="texte"><strong>Für Einsteiger wirkt es manchmal überraschend, dass man im Trading nicht nur bei steigenden Kursen gewinnen kann, sondern auch bei fallenden:</strong></p>
+    <ul class="liste"><strong>
+      <li>Long gehen (auf steigende Kurse setzen): Du kaufst einen Wert in der Erwartung, dass sein Kurs steigt, und verkaufst ihn später zu einem höheren Preis.</li>
+      <li>Short gehen (auf fallende Kurse setzen): Du erwartest, dass ein Kurs fällt. Über bestimmte Finanzinstrumente (wie CFDs) kannst du eine Position eröffnen, die im Wert steigt, wenn der Kurs des Basiswerts nach unten läuft – und fällt, wenn der Kurs steigt.</li>
+     </ul>
+     <p class="texte"><strong>In beiden Fällen gilt: Der Markt kann sich auch gegen deine Erwartung bewegen. Deshalb gehört zu jeder Trading-Idee immer auch die Frage: „Wo liegt der Punkt, an dem meine Annahme falsch ist und ich den Verlust begrenze?“</strong></p>
+     <h3>5. Schließt sich beides aus?</h3>
+     <p class="texte"><strong>Nein – in der Praxis trennen viele Menschen beide Welten bewusst voneinander. Ein langfristiges Depot zum Vermögensaufbau ist etwas anderes als ein separates Trading-Konto mit festen Regeln für einzelne Trades. Gerade für Anfänger ist diese Trennung wichtig, damit langfristige Sparziele nicht durch kurzfristige Handelsentscheidungen durcheinandergebracht werden.</strong></p>
+     <h3>6. Kurz gemerkt für den Lernpfad</h3>
+     <ul class="liste"><strong>
+      <li>Investieren setzt auf Zeit, Geduld und langfristige Entwicklung.</li>
+      <li>Trading setzt auf Struktur, Wahrscheinlichkeiten, sauberes Risikomanagement und emotionale Kontrolle.</li>
+      <li>Bevor wir uns in Modul 1.2 anschauen, welche Handelswerte (Assets) überhaupt gehandelt werden können, gilt als Grundregel: Kein Trade ohne klaren Plan und begrenzte Verluste.</li>
+     </ul>
    </div>
 
-   <div id="text1.2" class="text-modul">
+   <div class="text-modul">
     <h2 id="text1_2">1.2 - Was sind Assets (Handelswerte / Basiswerte)?</h2>
-    <p id="grundlagen_absatz2"><strong>--Platzhalter--</strong></p>
+    <h3>Kurzer Einstieg: Was bedeutet das Wort „Asset“ im Trading?</h3>
+    <p class="texte"><strong>m Trading und in der Finanzwelt bezeichnet der Begriff Asset (oft auch Handelswert oder Basiswert genannt) einfach das, was gehandelt wird. Wenn jemand sagt: „Ich trade heute Gold“ oder „Ich beobachte den DAX“, dann ist Gold oder der DAX das Asset.</strong></p>
+    <p class="texte"><strong>Man kann sich ein Asset wie ein Produkt im Regal vorstellen – nur dass es hier nicht um Äpfel oder Schuhe geht, sondern um Finanzwerte, deren Preis sich ständig ändert. Im Daytrading und Scalping sucht man sich gezielt Assets aus, die genug Bewegung (Volatilität) und genügend Käufer und Verkäufer (Liquidität) bieten, damit sich kurzfristige Trades überhaupt lohnen.</strong></p>
+    <p class="texte"><strong>Merksatz für den Einstieg: Ein Asset ist der konkrete Finanzwert, auf dessen Kursbewegung du beim Traden setzt – zum Beispiel eine Währung, ein Rohstoff, ein Aktienindex, eine Aktie oder eine Kryptowährung.</strong></p>
+    <h3>Die wichtigsten Asset-Klassen im Überblick</h3>
+    <p class="texte"><strong>Damit man im Trading nicht den Überblick verliert, teilt man Handelswerte in Asset-Klassen (Kategorien) ein. Jede Klasse verhält sich ein bisschen anders, hat eigene Handelszeiten und reagiert auf andere Nachrichten.</strong></p>
+    <h3>1. Währungen (Forex / Devisen)</h3>
+    <p class="texte"><strong>Beim Handel mit Währungen tauscht man immer eine Währung gegen eine andere. Deshalb spricht man von Währungspaaren.</strong></p>
+     <ul class="liste"><strong>
+      <li>Bekannte Beispiele: EUR/USD (Euro gegen US-Dollar), GBP/USD (Britisches Pfund gegen US-Dollar), USD/JPY (US-Dollar gegen Japanischen Yen).</li>
+      <li>Wie liest man ein Paar? Die erste Währung heißt Basiswährung, die zweite Kurswährung. Steht EUR/USD bei 1,1000, kostet 1 Euro aktuell 1,10 US-Dollar. Steigt der Kurs auf 1,1050, ist der Euro im Vergleich zum Dollar stärker geworden.</li>
+      <li>Besonderheit im Trading: Der Devisenmarkt (Forex) gehört zu den größten und liquidesten Märkten der Welt. Viele Paare laufen besonders rund um die Öffnungszeiten von London und New York.</li>
+     </ul>
+     <h3>2. Rohstoffe (Commodities)</h3>
+      <p class="texte"><strong>Rohstoffe sind physische Güter aus Natur und Landwirtschaft – unterteilt in Edelmetalle (wie Gold und Silber), Energieträger (wie Rohöl oder Erdgas) und Agrarrohstoffe (wie Weizen oder Kaffee).</strong></p>
+     <ul class="liste"><strong>
+      <li>Bekannte Beispiele: XAU/USD (Gold gegen US-Dollar), XAG/USD (Silber), WTI oder Brent (Rohöl).</li>
+      <li>Warum Gold (XAU/USD) für Daytrader und Scalper so spannend ist: Gold reagiert oft stark auf Zinsentscheidungen, Inflationsdaten, geopolitische Spannungen und die Stärke oder Schwäche des US-Dollars. Es bewegt sich häufig dynamisch, kann aber in ruhigen Stunden auch abrupte Richtungswechsel („Spikes“) zeigen. Das macht es für kurzfristige Strategien interessant, verlangt aber ein sauberes Risikomanagement.</li>
+     </ul>
+     <h3>3. Aktienindizes (Indizes)</h3>
+     <p class="texte"><strong>Ein Index fasst die Kursentwicklung einer bestimmten Gruppe von Aktien zu einer einzigen Kennzahl zusammen. Statt eine einzelne Firma zu analysieren, beobachtet man damit einen ganzen Markt oder Sektor.</strong></p>
+     <ul class="liste"><strong>
+      <li>Bekannte Beispiele:</li>
+        <ul class="liste">
+          <li>DAX: Die 40 größten und umsatzstärksten börsennotierten Unternehmen in Deutschland.</li>
+          <li>S&P 500: 500 große US-Unternehmen – gilt als wichtiges Barometer für den US-Aktienmarkt.</li>
+          <li>NASDAQ 100: Stark technologie- und wachstumsorientierte US-Unternehmen.</li>
+        </ul>
+        <li>Besonderheit im Trading: Indizes haben oft klare Tagesrhythmen – zum Beispiel rund um die Eröffnung der jeweiligen Börse (etwa 09:00 Uhr beim DAX oder 15:30 Uhr MEZ bei den großen US-Indizes).</li>
+     </ul>
+     <h3>4. Einzelaktien</h3>
+      <p class="texte"><strong>Eine Aktie ist ein Anteil an einem einzelnen Unternehmen (z. B. Apple, Microsoft, Siemens oder NVIDIA).</strong></p>
+      <ul class="liste">
+        <li>Besonderheit im Trading: Einzelaktien können durch unternehmensspezifische Ereignisse stark reagieren – etwa durch Quartalszahlen, Produktstarts, CEO-Wechsel oder Analystenbewertungen. Nach Börsenschluss oder vor Handelsbeginn kann es zu Kurslücken (Gaps) kommen, wenn über Nacht wichtige Nachrichten veröffentlicht wurden.</li>
+      </ul>
+      <h3>5. Kryptowährungen</h3>
+      <p class="texte"><strong>Kryptowährungen sind digitale Vermögenswerte, die auf Blockchain-Technologie basieren und nicht von einer klassischen Zentralbank herausgegeben werden.</strong></p>
+      <ul class="liste">
+        <li>Bekannte Beispiele: BTC/USD (Bitcoin gegen US-Dollar), ETH/USD (Ethereum gegen US-Dollar).</li>
+        <li>Besonderheit im Trading: Im Gegensatz zu vielen klassischen Börsenmärkten sind Kryptowährungen rund um die Uhr – also auch am Wochenende – handelbar. Sie sind bekannt für teils sehr starke Schwankungen (hohe Volatilität) in kurzer Zeit.</li>
+      </ul>
+      <h3>Woran erkennt man ein „geeignetes“ Asset für Daytrading und Scalping?</h3>
+      <p class="texte"><strong>Nicht jedes Asset passt zu jedem Trading-Stil. Gerade beim Daytrading und besonders beim Scalping (sehr kurze Haltedauer von Sekunden bis wenigen Minuten) achten Trader vor allem auf drei Eigenschaften:</strong></p>
+      <ol class="liste">
+        <li>Volatilität (Bewegungsfreude): Ohne Kursbewegung gibt es keine Chancen auf kurzfristige Gewinne. Ist ein Markt zu träge, passiert kaum etwas. Ist er extrem unruhig, steigen Fehlsignale und das Risiko.</li>
+        <li>Liquidität (Handelsaktivität): Hohe Liquidität bedeutet, dass ständig viele Käufer und Verkäufer aktiv sind. Das sorgt meist für zügige Orderausführung und faire Preise.</li>
+        <li>Handelskosten (Spread): Besonders beim Scalping, wo viele Trades mit vergleichsweise kleinen Kurszielen gemacht werden, spielt der Spread (die Preisdifferenz zwischen Kauf- und Verkaufskurs) eine große Rolle. Ein zu hoher Spread frisst schnelle Gewinne schnell wieder auf.</li>
+      </ol>
    </div>
 
-   <div id="text1.3" class="text-modul">
+   <div class="text-modul">
     <h2 id="text1_3">1.3 - Long und Short Wie verdient man an fallenden Kursen?</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <h3>Kurzer Einstieg: Zwei Richtungen statt nur einer</h3>
+    <p class="texte"><strong>Wer neu an die Finanzmärkte kommt, denkt oft automatisch: „Geld verdient man nur, wenn ein Kurs steigt – man kauft günstig und verkauft später teurer.“ Beim klassischen Investieren in Aktien oder ETFs stimmt das auch meistens.</strong></p>
+    <p class="texte"><strong>Im Trading – und ganz besonders im Daytrading, Scalping und CFD-Handel – stehen dir jedoch beide Marktrichtungen offen. Du kannst sowohl auf steigende Kurse (Long) als auch auf fallende Kurse (Short) setzen. In der Fachsprache nennt man diese beiden Richtungen Long gehen und Short gehen.</strong></p>
+    <p class="texte"><strong>Merksatz für den Einstieg: Long bedeutet, du setzt auf steigende Kurse (erst kaufen, später verkaufen). Short bedeutet, du setzt auf fallende Kurse (erst verkaufen, später günstiger zurückkaufen).</strong></p>
+    <h3>1. Long gehen (Auf steigende Kurse setzen)</h3>
+    <p class="texte"><strong>Der Begriff Long hat nichts mit einer langen Zeitdauer zu tun – auch ein Scalper, der einen Trade nur 30 Sekunden hält, geht „Long“, wenn er auf einen steigenden Kurs setzt.</strong></p>
+    <h3>So funktioniert ein Long-Trade Schritt für Schritt:</h3>
+    <ol class="liste">
+        <li>Markteinschätzung: Du analysierst den Chart (z. B. bei Gold XAU/USD) und erwartest, dass der Preis gleich steigen wird.</li>
+        <li>Einstieg (Buy / Kauf): Du eröffnest eine Long-Position zum aktuellen Kaufkurs.</li>
+        <li>Kursbewegung: Der Markt bewegt sich wie erhofft nach oben.</li>
+        <li>Ausstieg (Sell / Verkauf): Du schließt die Position wieder – das entspricht einem Verkauf zum höheren Kurs.</li>
+        <li>Ergebnis: Die Differenz zwischen deinem niedrigeren Einstiegskurs und deinem höheren Ausstiegskurs ist dein Gewinn (abzüglich Handelskosten wie dem Spread). Fällt der Kurs stattdessen unter deinen Einstieg, machst du Verlust.</li>
+     </ol>
+     <h3>Anschauliches Beispiel (Long):</h3>
+     <ul class="liste">
+        <li>Der Goldpreis (XAU/USD) steht bei 2.650,00 USD.</li>
+        <li>Du gehst Long (kaufst).</li>
+        <li>Eine Stunde später steigt der Kurs auf 2.660,00 USD, und du schließt den Trade.</li>
+        <li>Du hast 10,00 USD Kursbewegung in deine Richtung mitgenommen.</li>
+     </ul>
+     <h3>2. Short gehen (Auf fallende Kurse setzen)</h3>
+     <p class="texte"><strong>Für Einsteiger wirkt Short gehen (auch Leerverkauf oder Short-Selling genannt) oft erst einmal unlogisch: Wie kann man etwas verkaufen, das man vorher gar nicht besessen hat?</strong></p>
+     <h3>Die Idee dahinter – einfach erklärt:</h3>
+     <p class="texte"><strong>Stell dir vor, ein Freund leiht dir ein begehrtes Smartphone, das aktuell 1.000 € wert ist, und du versprichst ihm, genau dieses Modell nächste Woche zurückzugeben.</strong></p>
+     <ul class="liste">
+        <li>Du verkaufst das geliehene Smartphone sofort für 1.000 €.</li>
+        <li>Drei Tage später sinkt der Marktpreis für das Gerät auf 800 €.</li>
+        <li>Du kaufst das gleiche Smartphone für 800 € zurück und gibst es deinem Freund wie vereinbart wieder.</li>
+        <li>Dein Ergebnis: Du hast 1.000 € eingenommen und 800 € ausgegeben – die Differenz von 200 € bleibt als Gewinn bei dir.</li>
+     </ul>
+     <p class="texte"><strong>Genau dieses Prinzip passiert im Hintergrund an den Finanzmärkten – nur vollautomatisch per Mausklick. Im CFD-Handel (Differenzkontrakte) ist es sogar noch einfacher: Hier musst du nichts physisch ausleihen, sondern vereinbarst mit dem Broker direkt einen Kontrakt auf fallende Kurse.</strong></p>
+     <h3>So funktioniert ein Short-Trade Schritt für Schritt:</h3>
+     <ol class="liste">
+        <li>Markteinschätzung: Du erwartest, dass ein Kurs gleich fallen wird (z. B. nach schlechten Wirtschaftsdaten oder an einem starken Widerstand).</li>
+        <li>Einstieg (Sell / Verkauf): Du eröffnest eine Short-Position.</li>
+        <li>Kursbewegung: Der Kurs fällt wie erwartet nach unten.</li>
+        <li>Ausstieg (Buy / Rückkauf): Du schließt die Position – das entspricht technisch einem Rückkauf zum niedrigeren Kurs.</li>
+        <li>Ergebnis: Die Differenz zwischen deinem höheren Einstiegskurs und deinem niedrigeren Ausstiegskurs ist dein Gewinn. Steigt der Kurs hingegen weiter an, entsteht ein Verlust.</li>
+     </ol>
+     <h3>Anschauliches Beispiel (Short):</h3>
+     <ul class="liste">
+        <li>Der Goldpreis (XAU/USD) steht bei 2.660,00 USD.</li>
+        <li>Du gehst Short (verkaufst).</li>
+        <li>Der Kurs fällt auf 2.645,00 USD, und du schließt den Trade.</li>
+        <li>Du hast 15,00 USD Kursbewegung nach unten als Gewinn mitgenommen.</li>
+     </ul>
+     <h3>3. Wichtige Fachbegriffe rund um Long & Short</h3>
+     <p class="texte"><strong>Im Trading-Alltag tauchen rund um diese beiden Richtungen oft typische Begriffe auf, die du in jedem Forum, Buch oder Chart-Tool wiederfindest:</strong></p>
+     <ul class="liste">
+       <li>Bullen & Bullisch (Bullish): Ein Markt oder Trader, der auf steigende Kurse (Long) setzt. Das Bild kommt vom Stier, der mit seinen Hörnern von unten nach oben stößt.</li>
+       <li>Bären & Bärisch (Bearish): Ein Markt oder Trader, der auf fallende Kurse (Short) setzt. Das Bild kommt vom Bären, der mit seiner Pranke von oben nach unten schlägt.</li>
+       <li>Position eröffnen vs. Position schließen:</li>
+         <ul>
+           <li>Öffnest du einen Long, steigst du mit Kauf (Buy) ein und schließt ihn mit Verkauf (Sell).</li>
+           <li>Öffnest du einen Short, steigst du mit Verkauf (Sell) ein und schließt ihn mit Kauf (Buy).</li>
+         </ul>
+     </ul>
+     <h3>4. Warum das für Daytrader und Scalper entscheidend ist</h3>
+     <p class="texte"><strong>Finanzmärkte bewegen sich niemals nur in eine Richtung. Selbst an starken Tagen wechseln sich Aufwärtswellen und Abwärtskorrekturen ständig ab.</strong></p>
+     <ol class="liste">
+        <li>Doppelt so viele Chancen: Du musst nicht tagelang warten, bis ein Markt endlich steigt – auch Abwärtsbewegungen sind handelbar.</li>
+        <li>Absicherung (Hedging): Fortgeschrittene Trader nutzen Short-Positionen manchmal auch, um bestehende Long-Positionen vorübergehend gegen Kursrückgänge abzusichern.</li>
+        <li>Vorsicht bei schnellen Gegenbewegungen: Fallende Märkte bewegen sich oft schneller und hektischer als steigende Märkte (Panikverkäufe passieren meist schneller als langsamer Vertrauensaufbau). Deshalb sind ein fester Stop-Loss und ein klares Risikomanagement bei Short-Trades genauso unverzichtbar wie bei Long-Trades.</li>
+     </ol>
    </div>
 
     <h2 class="Über-Modul"><u>Modul 2 - Marktmechanik & Handelsplätze - Wie entstehen Kurse?</u></h2>
 
-   <div id="text2.1" class="text-modul">
+   <div class="text-modul">
     <h2 id="text2_1">2.1 - Wie funktioniert ein Handelsplatz (Börse vs. OTC / Broker)?</h2>
-    <p id="grundlagen_absatz1"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text2.2" class="text-modul">
+   <div class="text-modul">
     <h2 id="text2_2">2.2 - Angebot, Nachfrage & Liquidität:</h2>
-    <p id="grundlagen_absatz2"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text2.3" class="text-modul">
+   <div class="text-modul">
     <h2 id="text2_3">2.3 - Bid, Ask und der Spread (Die Handelskosten)</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text2.4" class="text-modul">
+   <div class="text-modul">
     <h2 id="text2_4">2.4 - Pips, Punkte und Ticks:</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text2.5" class="text-modul">
+   <div class="text-modul">
     <h2 id="text2_5">2.5 - Die wichtigsten Ordertypen:</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
     <h2 class="Über-Modul"><u>Modul 3 - Zeit & Rythmus - Die globalen Handelssessions</u></h2>
 
-   <div id="text3.1" class="text-modul">
+   <div class="text-modul">
     <h2 id="text3_1">3.1 - Die Asien-Session (Tokio / Sydney - ca. 01:00 bis 09:00 Uhr MEZ)</h2>
-    <p id="grundlagen_absatz1"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text3.2" class="text-modul">
+   <div class="text-modul">
     <h2 id="text3_2">3.2 - Die Europa-/ London-Session (ca. 09:00 bis 17:30 Uhr MEZ)</h2>
-    <p id="grundlagen_absatz2"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text3.3" class="text-modul">
+   <div class="text-modul">
     <h2 id="text3_3">3.3 - Die US- / New-York-Session (ca. 14:30 bis 22:00 Uhr MEZ)</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text3.4" class="text-modul">
+   <div class="text-modul">
     <h2 id="text3_4">3.4 - Die Überlappung (London + New York, ca. 14:30 bis 17:30 Uhr MEZ)</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text3.5" class="text-modul">
+   <div class="text-modul">
     <h2 id="text3_5">3.5 - Wirtschaftsnachrichten (News-Events)</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
     <h2 class="Über-Modul"><u>Modul 4 - Hebel, Margin & CFDs - Die Mechanik dahinter</u></h2>
 
-   <div id="text4.1" class="text-modul">
+   <div class="text-modul">
     <h2 id="text4_1">4.1 - Was ist ein CFD (Contract for Difference)?</h2>
-    <p id="grundlagen_absatz1"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text4.2" class="text-modul">
+   <div class="text-modul">
     <h2 id="text4_2">4.2 - Positionsgröße (Lot-Größe)</h2>
-    <p id="grundlagen_absatz2"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text4.3" class="text-modul">
+   <div class="text-modul">
     <h2 id="text4_3">4.3 - Wie funktioniert ein Hebel (Leverage, z.B. 1:20)</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text4.4" class="text-modul">
+   <div class="text-modul">
     <h2 id="text4_4">4.4 - Margin, Freie Margin und Margin Call</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
     <h2 class="Über-Modul"><u>Modul 5 - Risikomanagement & Chart-Lesen - Das Überlebens-Paket</u></h2>
 
-   <div id="text5.1" class="text-modul">
+   <div class="text-modul">
     <h2 id="text5_1">5.1 - Charts lesen (Kerzencharts / Candlesticks)</h2>
-    <p id="grundlagen_absatz1"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text5.2" class="text-modul">
+   <div class="text-modul">
     <h2 id="text5_2">5.2 - Stop-Loss (SL) und Take-Profit (TP)</h2>
-    <p id="grundlagen_absatz2"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text5.3" class="text-modul">
+   <div class="text-modul">
     <h2 id="text5_3">5.3 - Die 1%-Regel & Positionsgrößen-Berechnung</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text5.4" class="text-modul">
+   <div class="text-modul">
     <h2 id="text5_4">5.4 - Chance-Risiko-Verhältnis (CRV / Risk-Reward-Ratio)</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
 
-   <div id="text5.5" class="text-modul">
+   <div class="text-modul">
     <h2 id="text5_5">5.5 - Typische Anfängerfehler (Psychologie & Disziplin</h2>
-    <p id="grundlagen_absatz3"><strong>--Platzhalter--</strong></p>
+    <p class="texte"><strong>--Platzhalter--</strong></p>
    </div>
-    <nav>
+    <nav class="button-strategien">
       <a href="strategien.html" class="start-btn">Zu den Trading-Stile & Strategien</a>
     </nav>
   </main>

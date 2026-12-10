@@ -34,24 +34,30 @@ h2 {
   color: var(--header-color);
 }
 
-.start-btn {
+h3 {
+  margin: 30px 750px 20px;
+  color: white;
+}
+
+.start-btn,
+.strategien_button {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 240px;
-  height: 60px;
+  width: 220px;
+  height: 50px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  line-height: normal;
   background-color: var(--border-color);
   color: var(--text-color);
   text-decoration: none;
   border: 1px solid grey;
-  cursor: pointer;
-  margin-left: 800px;
-  border-radius: 12px;
-  box-shadow: 2px 4px 6px black;
+  border-radius: 10px;
+  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.5);
   transition: 0.2s;
-  margin-top: 2px;
-  margin-bottom: 30px;
-  text-align: center;
 }
 
 table {
@@ -70,21 +76,21 @@ th {
 }
 
 tr:first-child th {
-    border-top: none;
+  border-top: none;
 }
 
 tr:last-child td {
-    border-bottom: none;
+  border-bottom: none;
 }
 
 th:first-child,
 td:first-child {
-    border-left: none;
+  border-left: none;
 }
 
 th:last-child,
 td:last-child {
-    border-right: none;
+  border-right: none;
 }
 
 .start-btn:hover {
@@ -99,10 +105,10 @@ td:last-child {
 }
 
 .text-modul {
-  margin-bottom: 200px;
+  margin-bottom: 100px;
 }
 
-#button_strategien {
+.button-strategien {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -114,25 +120,10 @@ td:last-child {
   margin-bottom: 200px;
 }
 
-.strategien_button {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 190px;
-    height: 50px;
-    background-color: var(--border-color);
-    color: var(--text-color);
-    text-decoration: none;
-    border: 1px solid grey;
-    border-radius: 10px;
-    box-shadow: 2px 7px 12px rgba(0, 0, 0, 0.5);
-    transition: 0.2s;
-}
-
-#strategien_text {
+.strategien_text {
   text-align: justify;
   font-family: sans-serif;
-  margin: 10px 600px;
+  margin: 15px 600px;
   color: var(--text-color);
   display: grid;
   justify-content: center;
@@ -147,7 +138,7 @@ td:last-child {
   text-decoration: underline;
 }
 
-#text1_1, #text1_2, #text1_3, #text2_1, #text2_2, #text2_3, #text2_4, #text2_5, #text3_1, #text3_2, #text3_3, #text3_4, #text3_5, #text4_1, #text4_2, #text4_3, #text4_4, #text5_1, #text5_2, #text5_3, #text5_4, #text5_5 {
+#text1_1, #text1_2, #text1_3, #text2_1, #text2_2, #text2_3, #text2_4, #text2_5, #text3_1, #text3_2, #text3_3, #text3_4, #text3_5, #text4_1, #text4_2, #text4_3, #text4_4, #text5_1, #text5_2, #text5_3, #text5_4, #text5_5, #text7_1, #text7_2, #text7_3, #text7_4 {
   margin-left: 800px;
   color: var(--header-color);
 }
@@ -162,15 +153,31 @@ td:last-child {
   display: grid;
   justify-content: center;
 }
+
+.texte {
+  text-align: justify;
+  font-family: sans-serif;
+  margin: 10px 750px;
+  color: var(--text-color);
+  display: grid;
+  justify-content: center;
+}
   
 .modul p {
   text-align: center;
   font-size: 25px;
 }
 
-ul {
-  margin-left: 500px;
-  margin-right: 500px;
+.liste {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding-left: 35px;
+}
+
+.liste ul {
+  margin-top: 15px;
+  margin-bottom: 20px;
+  padding-left: 25px;
 }
 
 li {
@@ -258,6 +265,7 @@ summary {
 a {
   font-size: 20px;
   color: var(--text-color);
+  text-align: center;
 }
 
 #Thema {
@@ -307,22 +315,11 @@ a {
   justify-content: center;
 }
 
-#Modul_1 {
-  width: min(95%, 1000px);
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-
 #Absatz1_Einführung, #Absatz2_Einführung, #Absatz3_Einführung, #Absatz4_Einführung, #Absatz5_Einführung {
   margin: 10px 500px;
 }
 
 @media screen and (max-width: 768px) {
-
-    /* Grundlayout */
 
     * {
         box-sizing: border-box;
@@ -349,9 +346,6 @@ a {
         padding: 15px;
     }
 
-
-    /* Hauptüberschrift */
-
     h1,
     #Überschrift {
         position: static;
@@ -364,9 +358,6 @@ a {
         line-height: 1.4;
         text-align: center;
     }
-
-
-    /* Alle normalen Überschriften */
 
     h2 {
         width: 100%;
