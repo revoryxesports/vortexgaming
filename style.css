@@ -5,6 +5,10 @@
   --header-color: #D6AD60;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
   background-color: var(--background-color);
   font-family: Arial, sans-serif;
@@ -138,7 +142,7 @@ td:last-child {
   text-decoration: underline;
 }
 
-#text1_1, #text1_2, #text1_3, #text2_1, #text2_2, #text2_3, #text2_4, #text2_5, #text3_1, #text3_2, #text3_3, #text3_4, #text3_5, #text4_1, #text4_2, #text4_3, #text4_4, #text5_1, #text5_2, #text5_3, #text5_4, #text5_5, #text7_1, #text7_2, #text7_3, #text7_4 {
+#text1_1, #text1_2, #text1_3, #text2_1, #text2_2, #text2_3, #text2_4, #text2_5, #text3_1, #text3_2, #text3_3, #text3_4, #text3_5, #text4_1, #text4_2, #text4_3, #text4_4, #text5_1, #text5_2, #text5_3, #text5_4, #text5_5, #text7_1, #text7_2, #text7_3, #text7_4, #text8_1, #text8_2, #text8_3, #text8_4 {
   margin-left: 800px;
   color: var(--header-color);
 }
@@ -321,245 +325,320 @@ a {
 }
 
 @media screen and (max-width: 768px) {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
 
-    * {
-        box-sizing: border-box;
-    }
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
 
-    html, body {
-        width: 100%;
-        max-width: 100%;
-        margin: 0;
-        padding: 0;
-        overflow-x: hidden;
-    }
+  body {
+    padding-bottom: 95px; /* Platz für den fixierten Footer */
+  }
 
-    body {
-        padding-bottom: 20px;
-    }
+  /* Header & Navigation auf Unterseiten */
+  header {
+    width: 100%;
+    max-width: 100%;
+  }
 
-    main {
-        display: block;
-        position: static;
-        width: 100%;
-        max-width: 100%;
-        margin: 0;
-        padding: 15px;
-    }
+  h1,
+  #Überschrift,
+  #Überschrift_trading_grundlagen {
+    position: static;
+    left: auto;
+    top: auto;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 18px;
+    padding: 16px 12px;
+    font-size: clamp(20px, 6vw, 28px);
+    line-height: 1.35;
+    text-align: center;
+  }
 
-    h1,
-    #Überschrift {
-        position: static;
-        width: 100%;
-        max-width: 100%;
-        margin: 0 0 25px;
-        padding: 15px 10px;
+  .button-strategien {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px auto 24px;
+    padding: 0 12px;
+  }
 
-        font-size: clamp(22px, 6vw, 30px);
-        line-height: 1.4;
-        text-align: center;
-    }
+  .start-btn,
+  .strategien_button {
+    width: 100%;
+    max-width: 320px;
+    height: 48px;
+    font-size: 15px;
+  }
 
-    h2 {
-        width: 100%;
-        max-width: 100%;
-        margin: 25px 0 15px;
+  main {
+    display: block;
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0 14px 20px;
+  }
 
-        font-size: 21px;
-        line-height: 1.4;
-        text-align: center;
-    }
+  /* Überschriften & Modul-Texte (alle Seiten) */
+  h2,
+  .Über-Modul,
+  #text1_1, #text1_2, #text1_3,
+  #text2_1, #text2_2, #text2_3, #text2_4, #text2_5,
+  #text3_1, #text3_2, #text3_3, #text3_4, #text3_5,
+  #text4_1, #text4_2, #text4_3, #text4_4,
+  #text5_1, #text5_2, #text5_3, #text5_4, #text5_5,
+  #text7_1, #text7_2, #text7_3, #text7_4,
+  #text8_1, #text8_2, #text8_3, #text8_4 {
+    width: 100%;
+    max-width: 100%;
+    margin: 24px 0 12px;
+    margin-left: 0;
+    padding: 0;
+    font-size: clamp(18px, 5vw, 22px);
+    line-height: 1.35;
+    text-align: left;
+    overflow-wrap: break-word;
+  }
 
+  .Über-Modul {
+    text-align: center;
+    margin-top: 32px;
+    margin-bottom: 20px;
+  }
 
-    /* Einleitung */
+  h3 {
+    width: 100%;
+    max-width: 100%;
+    margin: 20px 0 10px;
+    padding: 0;
+    font-size: 17px;
+    line-height: 1.4;
+    text-align: left;
+    overflow-wrap: break-word;
+  }
 
-    .Einleitung {
-        display: block;
-        position: static;
-        float: none;
+  .text-modul,
+  .teil2 {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 36px;
+    padding: 0;
+  }
 
-        width: 100%;
-        max-width: 100%;
-        min-width: 0;
+  .texte,
+  .strategien_text,
+  #grundlagen_absatz1,
+  #grundlagen_absatz2,
+  #grundlagen_absatz3,
+  #strategien_text1,
+  #strategien_text2 {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 12px 0;
+    padding: 0;
+    font-size: 15px;
+    line-height: 1.65;
+    text-align: left;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
 
-        margin: 20px 0;
-        padding: 0;
+  .modul p {
+    font-size: 16px;
+    text-align: left;
+  }
 
-        text-align: left;
-    }
+  /* Einleitung (index.html) */
+  .Einleitung {
+    display: block;
+    position: static;
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 16px 0;
+    padding: 0;
+    text-align: left;
+  }
 
-    #Thema {
-        display: block;
-        width: 100%;
-        margin: 20px 0 30px;
+  #Thema {
+    display: block;
+    width: 100%;
+    margin: 16px 0 24px;
+    font-size: 17px;
+    line-height: 1.45;
+    text-align: center;
+  }
 
-        font-size: 18px;
-        line-height: 1.5;
-        text-align: center;
-    }
+  #Absatz1_Einführung,
+  #Absatz2_Einführung,
+  #Absatz3_Einführung,
+  #Absatz4_Einführung,
+  #Absatz5_Einführung {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 14px 0;
+    padding: 0;
+    font-size: 15px;
+    line-height: 1.65;
+    text-align: left;
+    overflow-wrap: break-word;
+  }
 
+  /* Listen */
+  .liste,
+  .liste ul,
+  ul {
+    width: 100%;
+    max-width: 100%;
+    margin: 12px 0;
+    padding-left: 20px;
+  }
 
-    /* Einleitungsabsätze */
+  li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+  }
 
-    #Absatz1_Einführung,
-    #Absatz2_Einführung,
-    #Absatz3_Einführung,
-    #Absatz4_Einführung,
-    #Absatz5_Einführung {
+  /* Tabellen horizontal scrollbar statt gequetscht */
+  table,
+  .tabelle {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 20px 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-collapse: collapse;
+  }
 
-        display: block;
-        width: 100%;
-        max-width: 100%;
-        min-width: 0;
+  th,
+  td {
+    min-width: 120px;
+    max-width: none;
+    padding: 10px 12px;
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: left;
+  }
 
-        margin: 20px 0;
-        padding: 0;
+  th {
+    font-size: 15px;
+  }
 
-        font-size: 15px;
-        line-height: 1.7;
-        text-align: left;
+  /* Inhaltsverzeichnis & Details (index.html) */
+  #Leitfaden_Start,
+  #Leitfaden_Start2,
+  #Leitfaden_Start3 {
+    display: block;
+    width: 100%;
+    margin: 28px 0 14px;
+    padding: 0;
+    font-size: 19px;
+    line-height: 1.4;
+    text-align: center;
+  }
 
-        overflow-wrap: break-word;
-        word-break: normal;
-    }
+  .modul {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    margin: 14px 0;
+    padding: 0;
+  }
 
+  details {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 12px;
+    padding: 4px;
+    font-size: 16px;
+    text-align: left;
+  }
 
-    /* Listen */
+  summary {
+    display: list-item;
+    width: 100%;
+    margin: 0;
+    margin-left: 0;
+    padding: 10px 8px;
+    font-size: 16px;
+    line-height: 1.45;
+    text-align: left;
+    cursor: pointer;
+    overflow-wrap: break-word;
+  }
 
-    ul {
-        width: 100%;
-        margin: 20px 0;
-        padding-left: 22px;
-    }
+  .button-container {
+    display: grid;
+    grid-template-columns: 68px minmax(0, 1fr);
+    width: 100%;
+    max-width: 100%;
+    margin: 12px 0;
+    padding: 6px;
+    gap: 8px;
+    align-items: stretch;
+  }
 
-    li {
-        margin-bottom: 15px;
-        font-size: 15px;
-        line-height: 1.6;
-    }
+  .button-container:hover {
+    transform: none;
+  }
 
+  .button-container p {
+    margin: 0;
+    padding: 8px 4px;
+    font-size: 14px;
+    text-align: center;
+    align-self: center;
+  }
 
-    /* Inhaltsverzeichnis */
+  .button-container a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 60px;
+    padding: 10px;
+    font-size: 15px;
+    line-height: 1.4;
+    text-align: center;
+    overflow-wrap: break-word;
+  }
 
-    #Leitfaden_Start,
-    #Leitfaden_Start2,
-    #Leitfaden_Start3 {
+  /* Footer */
+  #Footer_Bereich,
+  footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    min-height: 64px;
+    margin: 0;
+    padding: 8px 10px;
+    z-index: 999;
+  }
 
-        display: block;
-        width: 100%;
-        margin: 35px 0 20px;
-        padding: 0;
-
-        font-size: 19px;
-        line-height: 1.5;
-        text-align: center;
-    }
-
-
-    /* Module */
-
-    .modul {
-        position: static;
-        width: 100%;
-        max-width: 100%;
-        margin: 20px 0;
-        padding: 0;
-    }
-
-    details {
-        width: 100%;
-        max-width: 100%;
-        margin: 0 0 15px;
-        padding: 5px;
-
-        font-size: 16px;
-        text-align: left;
-    }
-
-    summary {
-        display: list-item;
-        width: 100%;
-        margin: 0;
-        padding: 10px 5px;
-
-        font-size: 16px;
-        line-height: 1.5;
-        text-align: left;
-
-        cursor: pointer;
-        overflow-wrap: break-word;
-    }
-
-
-    /* Modul-Buttons */
-
-    .button-container {
-        display: grid;
-        grid-template-columns: 65px minmax(0, 1fr);
-
-        width: 100%;
-        max-width: 100%;
-        margin: 15px 0;
-        padding: 5px;
-
-        gap: 8px;
-        align-items: stretch;
-    }
-
-    .button-container p {
-        margin: 0;
-        padding: 10px 0;
-
-        font-size: 14px;
-        text-align: center;
-        align-self: center;
-    }
-
-    .button-container a {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-
-        width: 100%;
-        min-width: 0;
-        min-height: 65px;
-
-        padding: 10px;
-
-        font-size: 15px;
-        line-height: 1.5;
-        text-align: center;
-
-        overflow-wrap: break-word;
-    }
-
-
-    /* Footer */
-
-    #Footer_Bereich {
-        position: static;
-        bottom: auto;
-        left: auto;
-
-        width: 100%;
-        height: auto;
-        min-height: 70px;
-
-        margin-top: 35px;
-        padding: 10px;
-    }
-
-    #Footer_Bereich p {
-        margin: 10px 0;
-        font-size: 12px;
-        line-height: 1.5;
-        text-align: center;
-    }
-
-    footer {
-        position: static;
-        width: 100%;
-        margin: 0;
-    }
-
+  #Footer_Bereich p {
+    margin: 4px 0;
+    font-size: 12px;
+    line-height: 1.4;
+    text-align: center;
+  }
 }
